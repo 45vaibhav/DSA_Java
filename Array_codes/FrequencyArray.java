@@ -30,7 +30,7 @@ class FrequencyArray{
 
 /*Enter the size array
 4
-Enter the array elements:
+Enter the array elements:jnk
 1
 2
 2
