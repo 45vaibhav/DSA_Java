@@ -35,7 +35,7 @@ Enter the array elements:jnkkl
 2
 2
 3
-max element pp is :3;
+max element pp is k:3;
 1
 2
 1
